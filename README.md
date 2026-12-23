@@ -8,7 +8,7 @@ The website displays current weather for Del Rio using the Open-Meteo API. It lo
 
 ## Testing
 
-Requires Node.js 18 or newer. Run `npm test` for local frontend, axe WCAG 2.1 A/AA, and color-contrast checks. Run `npm run test:live` to run those checks plus a live request to the Open-Meteo API; the live check requires internet access. axe runs in jsdom, so rendered color contrast is verified separately by the contrast test.
+Requires Node.js 20.19 or newer. Run `npm test` for local frontend, axe WCAG 2.1 A/AA, and color-contrast checks. Run `npm run test:live` to run those checks plus a live request to the Open-Meteo API; the live check requires internet access. axe runs in jsdom, so rendered color contrast is verified separately by the contrast test.
 
 The live check may fail when the environment cannot resolve or access `api.open-meteo.com`; it does not indicate a page defect unless the site is also failing in a browser with working network access.
 
